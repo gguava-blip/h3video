@@ -1,0 +1,22 @@
+[
+  {
+    "ref": "assets/studio/images/yyt-jinyu-turnaround.jpg",
+    "prompt": "Vertical portrait bedroom morning, short hair girl in pajamas on bed phone glowing chat bubbles vibe, window soft dawn light, crutches beside bed, cozy Chinese apartment",
+    "out": "assets/studio/images/yyt-scene-bedroom-morning.jpg"
+  },
+  {
+    "ref": "assets/studio/images/yyt-jinyu-turnaround.jpg",
+    "prompt": "Vertical apartment entryway, same injured girl on crutches leaning door frame, tall hoodie boy holding thermal soup bucket outside, polite awkward morning, Chinese manhua",
+    "out": "assets/studio/images/yyt-scene-entryway.jpg"
+  },
+  {
+    "ref": "assets/studio/images/yyt-jinyu-turnaround.jpg",
+    "prompt": "Vertical dining table morning, injured girl eating breakfast, sporty bright friend seated beside, takeout bags, warm home comedy",
+    "out": "assets/studio/images/yyt-scene-dining.jpg"
+  },
+  {
+    "ref": "assets/studio/images/yyt-jinyu-turnaround.jpg",
+    "prompt": "Vertical living room sofa, two girls lounging scrolling phones, livestream UI glow on screen, relaxed afternoon Chinese apartment",
+    "out": "assets/studio/images/yyt-scene-living-voicehall.jpg"
+  }
+]

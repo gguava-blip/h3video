@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+admin/node_modules/
+
+# Build
+admin/dist/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Local studio output (projects, renders, drafts)
+assets/studio/
+
+# Python venv (fanqie decode)
+.venv-fanqie/
+__pycache__/
+*.pyc
+
+# Editor / OS
+.DS_Store
+*.swp
+.idea/
+
+# Logs & temp
+*.log
+.tmp/
+
+# Claude local
+.claude/settings.local.json

@@ -1,0 +1,37 @@
+{
+  "model": "grok/grok-imagine-video",
+  "size": "9:16",
+  "seconds": "5",
+  "shots": [
+    {
+      "order": 1,
+      "out": "assets/studio/videos/yyt-ch01-scene01-morning-chat.mp4",
+      "sceneRef": "assets/studio/images/yyt-scene-bedroom-morning.jpg",
+      "characterRefs": [
+        "assets/studio/images/yyt-jinyu-turnaround.jpg",
+        "assets/studio/images/yyt-ximingrui-turnaround.jpg"
+      ],
+      "characters": ["靳虞", "奚明蕊"],
+      "prompt": "严格以首帧场景图为准，以参考人物图锁定脸型发型服装。竖屏中国漫剧。清晨闺蜜互怼：明艳女生蒙被躲手机震动；短发伤脚女生睡衣坐床头看聊天偷笑。中文对白氛围，无字幕无横线，微动镜头。"
+    },
+    {
+      "order": 2,
+      "out": "assets/studio/videos/yyt-ch01-scene02-crutch-doorbell.mp4",
+      "sceneRef": "assets/studio/images/yyt-scene-bedroom-morning.jpg",
+      "characterRefs": ["assets/studio/images/yyt-jinyu-turnaround.jpg"],
+      "characters": ["靳虞"],
+      "prompt": "严格首帧与靳虞参考图一致：家居睡衣绷带左脚拐杖。靠窗听人声鸟叫，掀被挪脚，拄拐走向门，门铃响连撑带蹦。中文内心独白氛围，竖屏漫剧，无黑边横线。"
+    },
+    {
+      "order": 3,
+      "out": "assets/studio/videos/yyt-ch01-scene03-entryway-soup.mp4",
+      "sceneRef": "assets/studio/images/yyt-scene-entryway.jpg",
+      "characterRefs": [
+        "assets/studio/images/yyt-jinyu-turnaround.jpg",
+        "assets/studio/images/yyt-gaonian-turnaround.jpg"
+      ],
+      "characters": ["靳虞", "高年"],
+      "prompt": "严格首帧玄关场景，靳虞与高年参考图锁脸锁服装。高挑卫衣男生递保温桶，拄拐女生倚门框微笑拒收，男生收回桶女生点头关门。中文：高年问脚伤送汤，靳虞婉拒。竖屏无letterbox。"
+    }
+  ]
+}

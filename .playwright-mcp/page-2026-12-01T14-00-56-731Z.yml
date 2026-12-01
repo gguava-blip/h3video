@@ -1,0 +1,32 @@
+- generic [ref=f1e3]:
+  - complementary [ref=f1e4]:
+    - link "H3 Studio 漫剧工作流管理" [ref=f1e5] [cursor=pointer]:
+      - /url: /projects
+      - text: H3 Studio
+      - generic [ref=f1e6]: 漫剧工作流管理
+    - navigation [ref=f1e7]:
+      - generic [ref=f1e8]:
+        - generic [ref=f1e9]:
+          - link "剧集库" [ref=f1e10] [cursor=pointer]:
+            - /url: /projects
+          - generic [ref=f1e11]: …
+        - generic [ref=f1e12]: 加载中…
+    - generic [ref=f1e14]:
+      - link "基础能力" [ref=f1e15] [cursor=pointer]:
+        - /url: /tools
+      - link "系统设置" [ref=f1e16] [cursor=pointer]:
+        - /url: /settings
+      - generic [ref=f1e17]: API 检测中…
+  - main [ref=f1e19]:
+    - generic [ref=f1e21]:
+      - button "← 全部剧集" [ref=f1e22] [cursor=pointer]
+      - heading "加载中…" [level=1] [ref=f1e23]
+    - navigation [ref=f1e24]:
+      - link "总览" [ref=f1e25] [cursor=pointer]:
+        - /url: /p/52ce331c-ae72-4701-80b2-3ab43ff0cb00/overview
+      - link "剧本" [ref=f1e26] [cursor=pointer]:
+        - /url: /p/52ce331c-ae72-4701-80b2-3ab43ff0cb00/script
+      - link "人物" [ref=f1e27] [cursor=pointer]:
+        - /url: /p/52ce331c-ae72-4701-80b2-3ab43ff0cb00/characters
+      - link "剧集创作" [ref=f1e28] [cursor=pointer]:
+        - /url: /p/52ce331c-ae72-4701-80b2-3ab43ff0cb00/episodes

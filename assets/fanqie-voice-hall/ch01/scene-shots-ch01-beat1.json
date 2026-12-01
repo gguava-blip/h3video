@@ -1,0 +1,21 @@
+{
+  "model": "grok/grok-imagine-video-1.5",
+  "size": "9:16",
+  "seconds": "10",
+  "shots": [
+    {
+      "order": 1,
+      "out": "assets/studio/videos/yyt-ch01-scene01-morning-chat.mp4",
+      "sceneRef": "assets/studio/images/yyt-scene-bedroom-morning.jpg",
+      "characterRefs": [
+        "assets/studio/images/yyt-jinyu-turnaround.jpg",
+        "assets/studio/images/yyt-ximingrui-turnaround.jpg"
+      ],
+      "characters": [
+        "靳虞",
+        "奚明蕊"
+      ],
+      "prompt": "The girl is exactly <IMAGE_0>: short black hair, oval face, cream pajama with blue clouds and yellow stars, white bandages on the left calf and left ankle, wooden crutch. She sits in the bedroom of the first frame. She speaks every Chinese word out loud, mouth matching, and finishes the whole line before the clip ends: 「早。还睡？自己一个人还睡得这么香？对不起，我错了。你昨天让人家喊你起床的。人家在家里等着你呦。」 Then she laughs and tosses the blank phone aside. No subtitles, no text on the phone, no second person, no English."
+    }
+  ]
+}

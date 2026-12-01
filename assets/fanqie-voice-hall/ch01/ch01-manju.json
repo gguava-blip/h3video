@@ -1,0 +1,369 @@
+{
+  "chapterIndex": 1,
+  "title": "第1章 兼职",
+  "beats": [
+    {
+      "id": "beat-ch01-01",
+      "order": 1,
+      "shotSize": "特写→分屏",
+      "place": "奚明蕊卧室／靳虞卧室·清晨",
+      "characterNames": [
+        "靳虞",
+        "奚明蕊"
+      ],
+      "action": "奚明蕊手机连震。她头扭向一边，反手拉被蒙住头。房间静下来。十分钟后她坐起，捞过手机，看清发信人后噼里啪啦一顿输出。切靳虞这边：对面秒回，她看到回复僵住，又滑跪又解释，最后笑出声，把手机扔到一边。",
+      "dialogue": "气泡【whale·靳虞压声】：早~（靳虞超绝压声版）／还睡？自己一个人还睡得这么香？／鸭头ererer（嗓子眼里发出性感的气泡音），一夜没见姐，心里是不是想的不行了？嗯？／有人相爱，有人夜里看海，有人一天七八个闹钟都叫不起来。／（托腮叹气）／气泡【接吻会减肥·奚明蕊】：靳虞！！／你看看现在才几点，你每天比我早上的第一泡尿来的都准时！／气泡【whale】：噗。／O.S.靳虞：奚明蕊估计是真被自己气疯了。／气泡【whale】：(＞人＜；)对不起，我错了。／你昨天让人家今天早上喊你起床的。（委屈巴巴）／你是不是忘记了？／想不起来也没关系，因为我也是瞎编的。／嘻嘻／O.S.奚明蕊：……淦！／气泡【接吻会减肥】：给姐洗干净等着！姐这就去把你剩的那条好腿也打瘸！／气泡【whale】：人家在家里等着你呦~（乖巧等待）／O.S.靳虞：一大早跟自家闺蜜犯完剑，心情都美好了。美好的一天从跟闺蜜犯剑开始。",
+      "scene": {
+        "name": "奚明蕊卧室／靳虞卧室·清晨",
+        "timeOfDay": "清晨",
+        "description": "奚明蕊手机连震。她头扭向一边，反手拉被蒙住头。房间静下来。十分钟后她坐起，捞过手机，看清发信人后噼里啪啦一顿输出。切靳虞这边：对面秒回，她看到回复僵住，又滑跪又解释，最后笑出声，把手机扔到一边。",
+        "mood": "",
+        "refImagePath": "assets/studio/images/yyt-scene-bedroom-morning.jpg"
+      },
+      "imagePrompt": "",
+      "videoPrompt": "按新人物设定图重出。靳虞脸锁长直发参考，奚明蕊脸锁盘发参考。8 条按 clips 顺序。",
+      "imagePath": "assets/studio/images/yyt-scene-bedroom-morning.jpg",
+      "videoPath": "assets/studio/videos/yyt-ch01-scene01-line01.mp4",
+      "clips": [
+        {
+          "id": "beat-ch01-01-line01",
+          "order": 1,
+          "speaker": "靳虞",
+          "dialogue": "早。还睡？自己一个人还睡得这么香？",
+          "videoPath": "assets/studio/videos/yyt-ch01-scene01-line01.mp4",
+          "videoPrompt": "Photorealistic live-action, natural skin, soft morning window light, shallow depth of field, a real bedroom. Not anime, not manhua, no ink outlines, no cel shading, no cartoon eyes. Lock the face to the character reference sheet: same eyes, nose, lips and hair.  <IMAGE_0> is Jin Yu and the only person on camera. Use her face from the large headshot on that sheet: long straight black hair, natural face. Costume: cream short pajama with blue clouds and yellow stars, white bandage on the left knee, wooden crutch. <IMAGE_1> is Xi Mingrui and must stay off screen. Do not wear a yellow hoodie. She is teasing, smiling and speaks this Chinese line out loud from the first word to the last word, mouth matching every syllable: 「早。还睡？自己一个人还睡得这么香？」 No subtitles, no writing, no English, no second person, no letterbox."
+        },
+        {
+          "id": "beat-ch01-01-line02",
+          "order": 2,
+          "speaker": "靳虞",
+          "dialogue": "鸭头ererer，一夜没见姐，心里是不是想的不行了？嗯？",
+          "videoPath": "assets/studio/videos/yyt-ch01-scene01-line02.mp4",
+          "videoPrompt": "Photorealistic live-action, natural skin, soft morning window light, shallow depth of field, a real bedroom. Not anime, not manhua, no ink outlines, no cel shading, no cartoon eyes. Lock the face to the character reference sheet: same eyes, nose, lips and hair.  <IMAGE_0> is Jin Yu and the only person on camera. Use her face from the large headshot on that sheet: long straight black hair, natural face. Costume: cream short pajama with blue clouds and yellow stars, white bandage on the left knee, wooden crutch. <IMAGE_1> is Xi Mingrui and must stay off screen. Do not wear a yellow hoodie. She is playful, low voice and speaks this Chinese line out loud from the first word to the last word, mouth matching every syllable: 「鸭头ererer，一夜没见姐，心里是不是想的不行了？嗯？」 No subtitles, no writing, no English, no second person, no letterbox."
+        },
+        {
+          "id": "beat-ch01-01-line03",
+          "order": 3,
+          "speaker": "靳虞",
+          "dialogue": "有人相爱，有人夜里看海，有人一天七八个闹钟都叫不起来。",
+          "videoPath": "assets/studio/videos/yyt-ch01-scene01-line03.mp4",
+          "videoPrompt": "Photorealistic live-action, natural skin, soft morning window light, shallow depth of field, a real bedroom. Not anime, not manhua, no ink outlines, no cel shading, no cartoon eyes. Lock the face to the character reference sheet: same eyes, nose, lips and hair.  <IMAGE_0> is Jin Yu and the only person on camera. Use her face from the large headshot on that sheet: long straight black hair, natural face. Costume: cream short pajama with blue clouds and yellow stars, white bandage on the left knee, wooden crutch. <IMAGE_1> is Xi Mingrui and must stay off screen. Do not wear a yellow hoodie. She is sighing, chin on hand and speaks this Chinese line out loud from the first word to the last word, mouth matching every syllable: 「有人相爱，有人夜里看海，有人一天七八个闹钟都叫不起来。」 No subtitles, no writing, no English, no second person, no letterbox."
+        },
+        {
+          "id": "beat-ch01-01-line04",
+          "order": 4,
+          "speaker": "奚明蕊",
+          "dialogue": "靳虞！你看看现在才几点，你每天比我早上的第一泡尿来的都准时！",
+          "videoPath": "assets/studio/videos/yyt-ch01-scene01-line04.mp4",
+          "videoPrompt": "Photorealistic live-action, natural skin, soft morning window light, shallow depth of field, a real bedroom. Not anime, not manhua, no ink outlines, no cel shading, no cartoon eyes. Lock the face to the character reference sheet: same eyes, nose, lips and hair.  <IMAGE_1> is Xi Mingrui and the only person on camera. Use her face from the large headshot on that sheet: sleek black hair pulled back, defined eyeliner. Costume: yellow hoodie, coral sweatpants, white sneakers. No crutch, no bandage, no pajamas. <IMAGE_0> is Jin Yu and must stay off screen. She is angry and speaks this Chinese line out loud from the first word to the last word, mouth matching every syllable: 「靳虞！你看看现在才几点，你每天比我早上的第一泡尿来的都准时！」 No subtitles, no writing, no English, no second person, no letterbox."
+        },
+        {
+          "id": "beat-ch01-01-line05",
+          "order": 5,
+          "speaker": "靳虞",
+          "dialogue": "噗。对不起，我错了。你昨天让人家今天早上喊你起床的。你是不是忘记了？",
+          "videoPath": "assets/studio/videos/yyt-ch01-scene01-line05.mp4",
+          "videoPrompt": "Photorealistic live-action, natural skin, soft morning window light, shallow depth of field, a real bedroom. Not anime, not manhua, no ink outlines, no cel shading, no cartoon eyes. Lock the face to the character reference sheet: same eyes, nose, lips and hair.  <IMAGE_0> is Jin Yu and the only person on camera. Use her face from the large headshot on that sheet: long straight black hair, natural face. Costume: cream short pajama with blue clouds and yellow stars, white bandage on the left knee, wooden crutch. <IMAGE_1> is Xi Mingrui and must stay off screen. Do not wear a yellow hoodie. She is sorry, soft and speaks this Chinese line out loud from the first word to the last word, mouth matching every syllable: 「噗。对不起，我错了。你昨天让人家今天早上喊你起床的。你是不是忘记了？」 No subtitles, no writing, no English, no second person, no letterbox."
+        },
+        {
+          "id": "beat-ch01-01-line06",
+          "order": 6,
+          "speaker": "靳虞",
+          "dialogue": "想不起来也没关系，因为我也是瞎编的。嘻嘻。人家在家里等着你呦。",
+          "videoPath": "assets/studio/videos/yyt-ch01-scene01-line06.mp4",
+          "videoPrompt": "Photorealistic live-action, natural skin, soft morning window light, shallow depth of field, a real bedroom. Not anime, not manhua, no ink outlines, no cel shading, no cartoon eyes. Lock the face to the character reference sheet: same eyes, nose, lips and hair.  <IMAGE_0> is Jin Yu and the only person on camera. Use her face from the large headshot on that sheet: long straight black hair, natural face. Costume: cream short pajama with blue clouds and yellow stars, white bandage on the left knee, wooden crutch. <IMAGE_1> is Xi Mingrui and must stay off screen. Do not wear a yellow hoodie. She is teasing again and speaks this Chinese line out loud from the first word to the last word, mouth matching every syllable: 「想不起来也没关系，因为我也是瞎编的。嘻嘻。人家在家里等着你呦。」 No subtitles, no writing, no English, no second person, no letterbox."
+        },
+        {
+          "id": "beat-ch01-01-line07",
+          "order": 7,
+          "speaker": "奚明蕊",
+          "dialogue": "给姐洗干净等着！姐这就去把你剩的那条好腿也打瘸！",
+          "videoPath": "assets/studio/videos/yyt-ch01-scene01-line07.mp4",
+          "videoPrompt": "Photorealistic live-action, natural skin, soft morning window light, shallow depth of field, a real bedroom. Not anime, not manhua, no ink outlines, no cel shading, no cartoon eyes. Lock the face to the character reference sheet: same eyes, nose, lips and hair.  <IMAGE_1> is Xi Mingrui and the only person on camera. Use her face from the large headshot on that sheet: sleek black hair pulled back, defined eyeliner. Costume: yellow hoodie, coral sweatpants, white sneakers. No crutch, no bandage, no pajamas. <IMAGE_0> is Jin Yu and must stay off screen. She is shouting and speaks this Chinese line out loud from the first word to the last word, mouth matching every syllable: 「给姐洗干净等着！姐这就去把你剩的那条好腿也打瘸！」 No subtitles, no writing, no English, no second person, no letterbox."
+        },
+        {
+          "id": "beat-ch01-01-line08",
+          "order": 8,
+          "speaker": "靳虞",
+          "dialogue": "一大早跟自家闺蜜犯完剑，心情都美好了。美好的一天从跟闺蜜犯剑开始。",
+          "videoPath": "assets/studio/videos/yyt-ch01-scene01-line08.mp4",
+          "videoPrompt": "Photorealistic live-action, natural skin, soft morning window light, shallow depth of field, a real bedroom. Not anime, not manhua, no ink outlines, no cel shading, no cartoon eyes. Lock the face to the character reference sheet: same eyes, nose, lips and hair.  <IMAGE_0> is Jin Yu and the only person on camera. Use her face from the large headshot on that sheet: long straight black hair, natural face. Costume: cream short pajama with blue clouds and yellow stars, white bandage on the left knee, wooden crutch. <IMAGE_1> is Xi Mingrui and must stay off screen. Do not wear a yellow hoodie. She is pleased, to herself and speaks this Chinese line out loud from the first word to the last word, mouth matching every syllable: 「一大早跟自家闺蜜犯完剑，心情都美好了。美好的一天从跟闺蜜犯剑开始。」 No subtitles, no writing, no English, no second person, no letterbox."
+        }
+      ]
+    },
+    {
+      "id": "beat-ch01-02",
+      "order": 2,
+      "shotSize": "近景→中景",
+      "place": "靳虞卧室·窗边到门口",
+      "characterNames": [
+        "靳虞"
+      ],
+      "action": "靳虞把手机扔到一边，靠在床头看窗外。窗外的人声和鸟叫都很轻。她掀开被子，把左腿一点一点挪出来，看着左脚哭笑不得。然后撑起拐杖，慢悠悠挪下床，往卫生间走。门铃响。她连撑带蹦朝门口去，这几步走得连连叹气。",
+      "dialogue": "O.S.靳虞：她这脚吧……说来话长。用蕊蕊的话说就是，这是阎王爷对不敬他的小小屁民的一点惩罚。怎么不算呢。她明明是见义勇为，这是她英雄的奖章！蕊蕊对此嗤之以鼻，还克扣了寄养在她家的黑豹一顿猫粮。崽啊，恕妈妈实在帮不了你了，但妈妈的心是跟你在一起的！／靳虞：来了来了。／低声：拐杖果然还是用着不太习惯。要不要买个电动轮椅在家玩……试试呢？不是说为了玩才想买，就是怎么也要比拐杖走的快吧？",
+      "scene": {
+        "name": "靳虞卧室·窗边到门口",
+        "timeOfDay": "清晨",
+        "description": "真实卧室，清晨窗边柔光。木床、皱床单、木地板。靳虞长直黑发，云朵星星睡衣，左膝白色绷带，木拐靠在身边。",
+        "mood": "安静，带着一点自嘲",
+        "refImagePath": "assets/studio/images/yyt-scene-ch01-beat02-bedroom.png"
+      },
+      "imagePrompt": "真实卧室，清晨窗边柔光。木床、皱床单、木地板。靳虞长直黑发，云朵星星睡衣，左膝白色绷带，木拐靠在身边。",
+      "videoPrompt": "按解码原文重写。场景图钉首帧，靳虞设定图锁脸。对白拆成 4 条。",
+      "imagePath": "assets/studio/images/yyt-scene-ch01-beat02-bedroom.png",
+      "videoPath": "assets/studio/videos/yyt-ch01-scene02-line01.mp4",
+      "clips": [
+        {
+          "id": "beat-ch01-02-line01",
+          "order": 1,
+          "speaker": "O.S.",
+          "dialogue": "她这脚吧，说来话长。用蕊蕊的话说，这是阎王爷对不敬他的小小屁民的一点惩罚。怎么不算呢。",
+          "videoPath": "assets/studio/videos/yyt-ch01-scene02-line01.mp4",
+          "videoPrompt": "Pinned first frame is this bedroom and this woman. Keep the photorealistic live-action style, soft morning light, natural skin. Not anime, no ink outlines. <IMAGE_0> locks Jin Yu: long straight black hair, cream cloud-and-star pajama, white bandage on the left knee, wooden crutch. Only she is in frame.  She sits on the bed looking at her bandaged left knee, wry and quiet, speaking as voice-over while her mouth moves. She speaks this whole Chinese line out loud, mouth matching every word, and finishes it: 「她这脚吧，说来话长。用蕊蕊的话说，这是阎王爷对不敬他的小小屁民的一点惩罚。怎么不算呢。」 No subtitles, no writing, no English, no second person, no letterbox."
+        },
+        {
+          "id": "beat-ch01-02-line02",
+          "order": 2,
+          "speaker": "O.S.",
+          "dialogue": "她明明是见义勇为，这是她英雄的奖章。蕊蕊对此嗤之以鼻，还克扣了黑豹一顿猫粮。崽啊，恕妈妈帮不了你了，但妈妈的心跟你在一起。",
+          "videoPath": "assets/studio/videos/yyt-ch01-scene02-line02.mp4",
+          "videoPrompt": "Pinned first frame is this bedroom and this woman. Keep the photorealistic live-action style, soft morning light, natural skin. Not anime, no ink outlines. <IMAGE_0> locks Jin Yu: long straight black hair, cream cloud-and-star pajama, white bandage on the left knee, wooden crutch. Only she is in frame.  She stays seated, looks at the knee, then sighs toward the window. She speaks this whole Chinese line out loud, mouth matching every word, and finishes it: 「她明明是见义勇为，这是她英雄的奖章。蕊蕊对此嗤之以鼻，还克扣了黑豹一顿猫粮。崽啊，恕妈妈帮不了你了，但妈妈的心跟你在一起。」 No subtitles, no writing, no English, no second person, no letterbox."
+        },
+        {
+          "id": "beat-ch01-02-line03",
+          "order": 3,
+          "speaker": "靳虞",
+          "dialogue": "来了来了。",
+          "videoPath": "assets/studio/videos/yyt-ch01-scene02-line03.mp4",
+          "videoPrompt": "Pinned first frame is this bedroom and this woman. Keep the photorealistic live-action style, soft morning light, natural skin. Not anime, no ink outlines. <IMAGE_0> locks Jin Yu: long straight black hair, cream cloud-and-star pajama, white bandage on the left knee, wooden crutch. Only she is in frame.  A doorbell has just rung. She grabs the wooden crutch, stands, and hops toward the bedroom door while calling out. She speaks this whole Chinese line out loud, mouth matching every word, and finishes it: 「来了来了。」 No subtitles, no writing, no English, no second person, no letterbox."
+        },
+        {
+          "id": "beat-ch01-02-line04",
+          "order": 4,
+          "speaker": "靳虞",
+          "dialogue": "拐杖果然还是用着不太习惯。要不要买个电动轮椅在家玩玩试试呢？不是为了玩，就是怎么也要比拐杖走得快吧？",
+          "videoPath": "assets/studio/videos/yyt-ch01-scene02-line04.mp4",
+          "videoPrompt": "Pinned first frame is this bedroom and this woman. Keep the photorealistic live-action style, soft morning light, natural skin. Not anime, no ink outlines. <IMAGE_0> locks Jin Yu: long straight black hair, cream cloud-and-star pajama, white bandage on the left knee, wooden crutch. Only she is in frame.  She moves slowly on the crutch across the bedroom, stops, and sighs while talking to herself. She speaks this whole Chinese line out loud, mouth matching every word, and finishes it: 「拐杖果然还是用着不太习惯。要不要买个电动轮椅在家玩玩试试呢？不是为了玩，就是怎么也要比拐杖走得快吧？」 No subtitles, no writing, no English, no second person, no letterbox."
+        }
+      ]
+    },
+    {
+      "id": "beat-ch01-03",
+      "order": 3,
+      "shotSize": "中景",
+      "place": "玄关门口",
+      "characterNames": [
+        "靳虞",
+        "高年"
+      ],
+      "action": "靳虞打开门。门口站着的不是要杀上门的奚明蕊，是一个身量很高的年轻男生。他先把靳虞从上到下看一遍，扬起笑，把保温桶递过来。靳虞靠在门旁，不让他进去，也不接。男生表情没变，把手收回。靳虞笑着点头。",
+      "dialogue": "高年：虞姐，我听我妈说你脚受伤了，没什么事吧？正好我妈今早煲了汤，我给你端过来一些。／靳虞：不用了，我的脚已经没什么事了，替我谢谢阿姨的好意。／高年：这样啊，那我就拿回去了。／靳虞：好。",
+      "scene": {
+        "name": "玄关门口",
+        "timeOfDay": "清晨",
+        "description": "公寓门打开。门里是靳虞，长直黑发，云朵星星睡衣，左膝白色绷带，拄木拐，靠在门框上。门外楼道是高年，短黑发，浅灰卫衣，深色牛仔裤，手里不锈钢保温桶。清晨柔光，真人实拍。",
+        "mood": "客气，有一点距离",
+        "refImagePath": "assets/studio/images/yyt-scene-ch01-beat03-entryway.png"
+      },
+      "imagePrompt": "公寓门打开。门里是靳虞，长直黑发，云朵星星睡衣，左膝白色绷带，拄木拐，靠在门框上。门外楼道是高年，短黑发，浅灰卫衣，深色牛仔裤，手里不锈钢保温桶。清晨柔光，真人实拍。",
+      "videoPrompt": "按解码原文重写，停在靳虞说好。玄关场景图钉首帧，靳虞和高年设定图锁脸。对白拆成 4 条。",
+      "imagePath": "assets/studio/images/yyt-scene-ch01-beat03-entryway.png",
+      "videoPath": "assets/studio/videos/yyt-ch01-scene03-line01.mp4",
+      "clips": [
+        {
+          "id": "beat-ch01-03-line01",
+          "order": 1,
+          "speaker": "高年",
+          "dialogue": "虞姐，我听我妈说你脚受伤了，没什么事吧？正好我妈今早煲了汤，我给你端过来一些。",
+          "videoPath": "assets/studio/videos/yyt-ch01-scene03-line01.mp4",
+          "videoPrompt": "Pinned first frame is this open apartment doorway. Photorealistic live-action, soft morning light, natural skin. Not anime, no ink outlines. <IMAGE_0> is Jin Yu inside the door: lock her face to the large headshot, long straight black hair, cream cloud-and-star pajama, white bandage on the left knee, wooden crutch. <IMAGE_1> is Gao Nian in the hallway: lock his face to the large headshot, short black hair, light gray hoodie, dark jeans, holding a stainless steel thermos. Do not swap their faces or clothes. No third person.  Gao Nian looks her over, smiles, and holds the thermos out toward her while he speaks. She stays by the door and does not take it. 高年 speaks this whole Chinese line out loud and finishes it, mouth matching: 「虞姐，我听我妈说你脚受伤了，没什么事吧？正好我妈今早煲了汤，我给你端过来一些。」 No subtitles, no writing, no English, no letterbox."
+        },
+        {
+          "id": "beat-ch01-03-line02",
+          "order": 2,
+          "speaker": "靳虞",
+          "dialogue": "不用了，我的脚已经没什么事了，替我谢谢阿姨的好意。",
+          "videoPath": "assets/studio/videos/yyt-ch01-scene03-line02.mp4",
+          "videoPrompt": "Pinned first frame is this open apartment doorway. Photorealistic live-action, soft morning light, natural skin. Not anime, no ink outlines. <IMAGE_0> is Jin Yu inside the door: lock her face to the large headshot, long straight black hair, cream cloud-and-star pajama, white bandage on the left knee, wooden crutch. <IMAGE_1> is Gao Nian in the hallway: lock his face to the large headshot, short black hair, light gray hoodie, dark jeans, holding a stainless steel thermos. Do not swap their faces or clothes. No third person.  Jin Yu leans on the doorframe, smiles, and refuses. She does not reach for the thermos. 靳虞 speaks this whole Chinese line out loud and finishes it, mouth matching: 「不用了，我的脚已经没什么事了，替我谢谢阿姨的好意。」 No subtitles, no writing, no English, no letterbox."
+        },
+        {
+          "id": "beat-ch01-03-line03",
+          "order": 3,
+          "speaker": "高年",
+          "dialogue": "这样啊，那我就拿回去了。",
+          "videoPath": "assets/studio/videos/yyt-ch01-scene03-line03.mp4",
+          "videoPrompt": "Pinned first frame is this open apartment doorway. Photorealistic live-action, soft morning light, natural skin. Not anime, no ink outlines. <IMAGE_0> is Jin Yu inside the door: lock her face to the large headshot, long straight black hair, cream cloud-and-star pajama, white bandage on the left knee, wooden crutch. <IMAGE_1> is Gao Nian in the hallway: lock his face to the large headshot, short black hair, light gray hoodie, dark jeans, holding a stainless steel thermos. Do not swap their faces or clothes. No third person.  Gao Nian keeps the same mild expression and pulls the thermos back. 高年 speaks this whole Chinese line out loud and finishes it, mouth matching: 「这样啊，那我就拿回去了。」 No subtitles, no writing, no English, no letterbox."
+        },
+        {
+          "id": "beat-ch01-03-line04",
+          "order": 4,
+          "speaker": "靳虞",
+          "dialogue": "好。",
+          "videoPath": "assets/studio/videos/yyt-ch01-scene03-line04.mp4",
+          "videoPrompt": "Pinned first frame is this open apartment doorway. Photorealistic live-action, soft morning light, natural skin. Not anime, no ink outlines. <IMAGE_0> is Jin Yu inside the door: lock her face to the large headshot, long straight black hair, cream cloud-and-star pajama, white bandage on the left knee, wooden crutch. <IMAGE_1> is Gao Nian in the hallway: lock his face to the large headshot, short black hair, light gray hoodie, dark jeans, holding a stainless steel thermos. Do not swap their faces or clothes. No third person.  Jin Yu nods and smiles. She does not close the door yet. 靳虞 speaks this whole Chinese line out loud and finishes it, mouth matching: 「好。」 No subtitles, no writing, no English, no letterbox."
+        }
+      ]
+    },
+    {
+      "id": "beat-ch01-04",
+      "order": 4,
+      "shotSize": "中景→近景",
+      "place": "楼道门口",
+      "characterNames": [
+        "靳虞",
+        "奚明蕊",
+        "高年"
+      ],
+      "action": "△ 靳虞正要关门，楼道里先传来奚明蕊一声怪叫。两人转头，看见她拎着袋子走来。靳虞隔空应她。高年叫蕊姐。奚明蕊当没看见保温桶，侧身把靳虞挡在门里，问他们吃了没有。高年说自己回去。奚明蕊说不多留。高年越过她，对门里的靳虞留了话。奚明蕊假笑、摆手、关门。",
+      "dialogue": "奚明蕊：oiii。／靳虞：oiiii！／高年：蕊姐。／奚明蕊：嗯，站在门口干嘛呢？吃饭了吗？／高年：还没，你们吃，我这就回去了。／奚明蕊：好，那就不多留了。／高年：嗯，虞姐，如果有什么事可以给我发泡泡，我就先走了。",
+      "scene": {
+        "name": "楼道门口",
+        "timeOfDay": "清晨",
+        "description": "公寓门开着的楼道。分镜各自有场景图，这一场不共用一张。",
+        "mood": "客套，挡架",
+        "refImagePath": ""
+      },
+      "imagePrompt": "",
+      "videoPrompt": "",
+      "imagePath": "",
+      "videoPath": "",
+      "clips": [
+        {
+          "id": "beat-ch01-04-shot01",
+          "order": 1,
+          "speaker": "奚明蕊",
+          "dialogue": "奚明蕊（画外，尖细）：oiii。",
+          "action": "△ 靳虞靠在门框里，想把这位送走。高年在门外，保温桶抱在胸前。\n△ 楼道里突然传来一声怪叫。两个人同时侧头。画面里仍然只有他们两个。",
+          "imagePrompt": "Open apartment door, morning. Jin Yu inside the doorway, Gao Nian outside with thermos. Both turn their heads toward the empty hallway. Xi Mingrui is not in frame.",
+          "imagePath": "assets/studio/images/yyt-ch01-beat04-shot01.png",
+          "videoPath": "assets/studio/videos/yyt-ch01-beat04-shot01.mp4",
+          "videoPrompt": ""
+        },
+        {
+          "id": "beat-ch01-04-shot02",
+          "order": 2,
+          "speaker": "靳虞",
+          "dialogue": "靳虞（扬声，拖长）：oiiii！",
+          "action": "△ 两人看过去。奚明蕊双手拎着袋子，从电梯方向走来，还没走到门口。\n△ 靳虞人在门里，隔空应她一声。",
+          "imagePrompt": "Jin Yu inside the doorway calling out. Gao Nian outside with thermos. Xi Mingrui far down the hallway walking toward them with shopping bags in both hands, only one of her.",
+          "imagePath": "assets/studio/images/yyt-ch01-beat04-shot02.png",
+          "videoPath": "assets/studio/videos/yyt-ch01-beat04-shot02.mp4",
+          "videoPrompt": ""
+        },
+        {
+          "id": "beat-ch01-04-shot03",
+          "order": 3,
+          "speaker": "奚明蕊",
+          "dialogue": "高年（点头）：蕊姐。\n奚明蕊（笑容不达眼底）：嗯，站在门口干嘛呢？吃饭了吗？",
+          "action": "△ 高年转向她，叫了一声。\n△ 奚明蕊已经侧身挡住门口，当没看见他手里的保温桶。靳虞被挡在门里，只露出半张脸。",
+          "imagePrompt": "Xi Mingrui stands in the doorway blocking it, yellow hoodie, looking at Gao Nian with a polite fake smile. Jin Yu is hidden behind her, only a sliver of her face. Gao Nian in the hallway holding the thermos.",
+          "imagePath": "assets/studio/images/yyt-ch01-beat04-shot03.png",
+          "videoPath": "assets/studio/videos/yyt-ch01-beat04-shot03.mp4",
+          "videoPrompt": ""
+        },
+        {
+          "id": "beat-ch01-04-shot04",
+          "order": 4,
+          "speaker": "高年",
+          "dialogue": "高年（退半步）：还没，你们吃，我这就回去了。\n奚明蕊（客套）：好，那就不多留了。",
+          "action": "△ 高年退半步，保温桶收回身侧。\n△ 奚明蕊点一下头，笑还是客套的。她仍挡着门。高年还没转身。",
+          "imagePrompt": "Gao Nian has stepped back, thermos down at his side, mouth open. Xi Mingrui still blocks the doorway and nods. Jin Yu stays hidden behind Xi, only a sliver of her face.",
+          "imagePath": "assets/studio/images/yyt-ch01-beat04-shot04.png",
+          "videoPath": "assets/studio/videos/yyt-ch01-beat04-shot04.mp4",
+          "videoPrompt": ""
+        },
+        {
+          "id": "beat-ch01-04-shot05",
+          "order": 5,
+          "speaker": "高年",
+          "dialogue": "高年（越过她，冲门里的靳虞）：嗯，虞姐，如果有什么事可以给我发泡泡，我就先走了。",
+          "action": "△ 高年探身，越过挡在中间的奚明蕊，看着门缝里的靳虞。\n△ 这句话是对靳虞说的。说完他要走。",
+          "imagePrompt": "Gao Nian leans past Xi Mingrui to look at Jin Yu, who is only a sliver of a face inside the doorway. Xi still blocks the door. Thermos at Gao Nian's side.",
+          "imagePath": "assets/studio/images/yyt-ch01-beat04-shot05.png",
+          "videoPath": "assets/studio/videos/yyt-ch01-beat04-shot05.mp4",
+          "videoPrompt": ""
+        },
+        {
+          "id": "beat-ch01-04-shot06",
+          "order": 6,
+          "speaker": "奚明蕊",
+          "dialogue": "",
+          "action": "△ 奚明蕊扬起一抹营业性的假笑，冲他摆摆手，把门带上。\n△ 高年已经转身。门缝里看不见靳虞。",
+          "imagePrompt": "The wooden door is almost shut. Xi Mingrui waves through the narrow gap with a fake smile. Gao Nian walks away down the hallway, seen from behind, thermos in hand. Jin Yu is not visible.",
+          "imagePath": "assets/studio/images/yyt-ch01-beat04-shot06.png",
+          "videoPath": "assets/studio/videos/yyt-ch01-beat04-shot06.mp4",
+          "videoPrompt": ""
+        }
+      ]
+    },
+    {
+      "id": "beat-ch01-05",
+      "order": 5,
+      "shotSize": "中近景",
+      "place": "餐桌",
+      "characterNames": [
+        "靳虞",
+        "奚明蕊"
+      ],
+      "action": "靳虞已一瘸一拐挪到餐桌，摆好外带早餐，坐着等。奚明蕊一脸稀奇在旁边坐下。靳虞狼吞虎咽，眼睛发亮。奚明蕊面无表情拿走她的香香蘸料。靳虞被辣得眼泪汪汪，吃得吁吁呜呜，不敢争。",
+      "dialogue": "奚明蕊：这个高年对你还贼心不死呢？／靳虞：不知道。／O.S.靳虞：真香啊，太好吃了！馋这口都馋好久了。／奚明蕊：你少吃点辣的，脚还没好呢。／O.S.靳虞：今天能破戒吃这一次已经很满足了。识时务者为俊杰，不能跟偶尔兼职饲养员的好闺蜜对着干。",
+      "scene": {
+        "name": "餐桌",
+        "timeOfDay": "上午",
+        "description": "靳虞已一瘸一拐挪到餐桌，摆好外带早餐，坐着等。奚明蕊一脸稀奇在旁边坐下。靳虞狼吞虎咽，眼睛发亮。奚明蕊面无表情拿走她的香香蘸料。靳虞被辣得眼泪汪汪，吃得吁吁呜呜，不敢争。",
+        "mood": "",
+        "refImagePath": "assets/studio/images/yyt-scene-dining.jpg"
+      },
+      "imagePrompt": "",
+      "videoPrompt": "靳虞已一瘸一拐挪到餐桌，摆好外带早餐，坐着等。奚明蕊一脸稀奇在旁边坐下。靳虞狼吞虎咽，眼睛发亮。奚明蕊面无表情拿走她的香香蘸料。靳虞被辣得眼泪汪汪，吃得吁吁呜呜，不敢争。",
+      "imagePath": "assets/studio/images/yyt-scene-dining.jpg",
+      "videoPath": ""
+    },
+    {
+      "id": "beat-ch01-06",
+      "order": 6,
+      "shotSize": "近景",
+      "place": "客厅沙发",
+      "characterNames": [
+        "靳虞",
+        "奚明蕊"
+      ],
+      "action": "两人躺沙发刷手机。靳虞枕在奚明蕊腿上，正在回哥哥消息。奚明蕊手机漏出一段直播声。她有一下没一下摸靳虞头发，眼不离屏。靳虞扭来扭去，矫揉造作。奚明蕊低头瞥了她一眼，捏住她的脸，怪腔回复。靳虞嘴被捏嘟起，嘿嘿一笑，又被敲一下，想了想认下。",
+      "dialogue": "直播声：谢谢接吻姐姐的点歌！姐姐想听什么，后台私信我或者在公屏上打出来哦~／靳虞：又在看那个语音厅？／奚明蕊：是啊，没事就去点几首歌听听。唱的还不错。／靳虞：人家唱歌也挺好听的呀，你怎么不让人家唱给你听啊，原来是另有新欢了吗？／奚明蕊：我何德何能让大小姐亲自唱给我听啊，唉，可怜我听过便忘不了，不过在网络上寻找替代品宛宛类卿罢了~／靳虞：我打赌我哥肯定不知道这事！／奚明蕊：他知道又怎么样？他跟我有关系吗？",
+      "scene": {
+        "name": "客厅沙发",
+        "timeOfDay": "午后",
+        "description": "两人躺沙发刷手机。靳虞枕在奚明蕊腿上，正在回哥哥消息。奚明蕊手机漏出一段直播声。她有一下没一下摸靳虞头发，眼不离屏。靳虞扭来扭去，矫揉造作。奚明蕊低头瞥了她一眼，捏住她的脸，怪腔回复。靳虞嘴被捏嘟起，嘿嘿一笑，又被敲一下，想了想认下。",
+        "mood": "",
+        "refImagePath": "assets/studio/images/yyt-scene-living-voicehall.jpg"
+      },
+      "imagePrompt": "",
+      "videoPrompt": "两人躺沙发刷手机。靳虞枕在奚明蕊腿上，正在回哥哥消息。奚明蕊手机漏出一段直播声。她有一下没一下摸靳虞头发，眼不离屏。靳虞扭来扭去，矫揉造作。奚明蕊低头瞥了她一眼，捏住她的脸，怪腔回复。靳虞嘴被捏嘟起，嘿嘿一笑，又被敲一下，想了想认下。",
+      "imagePath": "assets/studio/images/yyt-scene-living-voicehall.jpg",
+      "videoPath": ""
+    },
+    {
+      "id": "beat-ch01-07",
+      "order": 7,
+      "shotSize": "特写→中景",
+      "place": "同沙发·语音厅",
+      "characterNames": [
+        "靳虞",
+        "奚明蕊"
+      ],
+      "action": "屏幕切进音符上的语音厅：大厅人均万＋，礼物条飞过，比的是手速。奚明蕊正看的这个厅，她零零散散给喜欢的小主播刷了几十个。靳虞斜眼凑近，盯着奚明蕊的眼睛。奚明蕊嘴硬，眼神飘开。靳虞哼一声躺回去，自己也刷起厅。画面定在她勾起的嘴角。",
+      "dialogue": "靳虞：在语音厅唱歌是不是也挺好玩呀？我看语音厅这几年还挺火的。／奚明蕊：怎么？想试试？你别说，你真的可以试试，你现在脚伤成这样也没法到处跑，当个兼职玩玩养养脚伤也行。不用露脸，只要会唱歌就行。只需要坐着就好，每天排排档唱唱歌，时间自由。／O.S.奚明蕊：给她找点事干，省的每天准时准点在泡泡上骚扰她。／靳虞：你不会打着让我兼职忙起来以后就没时间去骚扰你的主意吧？／奚明蕊：怎么可能？／O.S.奚明蕊：就是这么想的，但坚决不承认。／靳虞：哼。／行吧，那就去试试。",
+      "scene": {
+        "name": "同沙发·语音厅",
+        "timeOfDay": "午后",
+        "description": "屏幕切进音符上的语音厅：大厅人均万＋，礼物条飞过，比的是手速。奚明蕊正看的这个厅，她零零散散给喜欢的小主播刷了几十个。靳虞斜眼凑近，盯着奚明蕊的眼睛。奚明蕊嘴硬，眼神飘开。靳虞哼一声躺回去，自己也刷起厅。画面定在她勾起的嘴角。",
+        "mood": "",
+        "refImagePath": "assets/studio/images/yyt-scene-living-voicehall.jpg"
+      },
+      "imagePrompt": "",
+      "videoPrompt": "屏幕切进音符上的语音厅：大厅人均万＋，礼物条飞过，比的是手速。奚明蕊正看的这个厅，她零零散散给喜欢的小主播刷了几十个。靳虞斜眼凑近，盯着奚明蕊的眼睛。奚明蕊嘴硬，眼神飘开。靳虞哼一声躺回去，自己也刷起厅。画面定在她勾起的嘴角。",
+      "imagePath": "assets/studio/images/yyt-scene-living-voicehall.jpg",
+      "videoPath": ""
+    }
+  ]
+}
